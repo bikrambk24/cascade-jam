@@ -19,3 +19,4 @@ a { color: #8fc2ff; }
 .muted { color: #a9addb; font-size: 14px; }
 nav { margin-top: 40px; font-size: 15px; }
 nav a { margin-right: 18px; }
+.store { display: inline-block; background: #ffd64d; color: #241a52; font-weight: 700; text-decoration: none; padding: 10px 18px; border-radius: 12px; margin-right: 10px; }
